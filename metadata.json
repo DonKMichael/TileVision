@@ -1,0 +1,6 @@
+{
+  "name": "TileVision",
+  "description": "AI-powered multi-brand tile discovery, comparison, and virtual interior room visualization platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
